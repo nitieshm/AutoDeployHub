@@ -8,7 +8,7 @@ Before starting the project you should have these things in your system.
 
 - Account on **AWS**
 - **Python** with Virtual environment & **Django** installed
-- Todo App code (we will use code from this repository : [Django todo app](https://github.com/shreys7/django-todo))
+- Todo App code (we will use code from this repository : [Django todo app](https://github.com/nitieshm/django-todo))
 
 ## Step 1 : Run Locally
 
