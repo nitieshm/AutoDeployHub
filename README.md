@@ -1,9 +1,5 @@
-Got it! I’ve updated all the image URLs to point to your new repo `https://github.com/nitieshm/AutoDeployHub`. Here’s the revised README:
 
----
-
-````markdown
-# DevOps Project 1 (using Docker, Jenkins and AWS)
+DevOps Project 1 (using Docker, Jenkins and AWS)
 In this project we will deploy a Django todo app on an AWS EC2 instance using Docker and Jenkins.
 
 ![](https://github.com/nitieshm/AutoDeployHub/blob/main/Screenshots/cover.jpg)
